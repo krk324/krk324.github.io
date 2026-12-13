@@ -15,8 +15,10 @@
     <link rel="preload" href="../fonts/zen-old-mincho-regular.woff2?v=0f147b93bb97" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="design.css?v=6b711629fb33">
     <link rel="stylesheet" href="immersive.css?v=6752fe7407f0">
-    <script src="scenery.js?v=e312a06aaa1f" defer></script>
-    <script src="motion.js?v=69f5041f6a54" defer></script>
+    <link rel="stylesheet" href="path.css?v=4bdcc69bb1a2">
+    <script src="scenery.js?v=f14aec44af0b" defer></script>
+    <script src="passage.js?v=84073a890020" defer></script>
+    <script src="motion.js?v=20c38996f8ab" defer></script>
   </head>
   <body id="top">
     <div class="paper-grain" aria-hidden="true"></div>
@@ -57,8 +59,12 @@
       <div class="progress" aria-hidden="true"></div>
     </header>
     <main id="main-content">
+      <div class="approach-path">
       <section class="hero" aria-labelledby="hero-title" data-season="1">
         <div class="forest" role="img" aria-label="Silver particles form a grove and a path. Two figures walk deeper into the forest.">
+          <canvas class="ridge" aria-hidden="true"></canvas>
+          <canvas class="depth" aria-hidden="true"></canvas>
+          <canvas class="drift" aria-hidden="true"></canvas>
           <canvas class="light" aria-hidden="true"></canvas>
           <canvas class="woodland" aria-hidden="true"></canvas>
         </div>
@@ -91,6 +97,7 @@
           </div>
         </div>
       </section>
+      </div>
       <div class="session-strip">
         <span>Meiji Jingu, North Entrance</span><span>Start between 7 and 10 am</span><span>Four places by lottery each month</span
         ><a href="#details">Session details ↗</a>
@@ -98,6 +105,7 @@
       <p class="credit">The forest is an artist’s impression of the setting.</p>
       <section id="concept" class="section split">
         <div>
+          <canvas class="trail" aria-hidden="true"></canvas>
 
           <div class="sectionnum">01 / CONCEPT</div>
           <h2>Your work. <br>The life you want.</h2>
@@ -153,6 +161,7 @@
         </p>
       </section>
       <section class="dark" id="reflection">
+        <canvas class="constellation" aria-hidden="true"></canvas>
         <div class="wrap split">
           <div>
             <div class="sectionnum">For you</div>
@@ -250,6 +259,7 @@
       </section>
       <section class="stillness">
         <div class="stillness-image">
+          <canvas class="lake" aria-hidden="true"></canvas>
           <canvas aria-hidden="true"></canvas>
         </div>
         <div class="stillness-copy">
@@ -343,6 +353,7 @@
         </div>
       </section>
       <section class="section voices" id="voices">
+        <canvas class="echo" aria-hidden="true"></canvas>
         <div class="sectionnum">VOICES</div>
         <h2>In their own words</h2>
         <div class="flow" aria-live="polite">
@@ -401,6 +412,7 @@
           <p class="small">
             I offer these walks for the chance to meet people and share what I’ve learned through conversation. Each month, I draw four names for free, one-time sessions. I generally don’t offer ongoing coaching.
           </p>
+          <canvas class="morning" aria-hidden="true"></canvas>
         </div>
         <div>
           <div class="terms">
