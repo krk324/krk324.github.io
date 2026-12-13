@@ -35,8 +35,9 @@
     }
   </script>
   <link rel="stylesheet" href="./css/tokens.css?v=f2fd10add24c">
-  <link rel="stylesheet" href="./css/site.css?v=7d1e1d9b06d8">
-  <script defer src="./js/cosmos.js?v=f6ec690a2e83"></script>
+  <link rel="stylesheet" href="./css/site.css?v=4915fc4e22bc">
+  <script defer src="./js/cosmos.js?v=777ffc1f7fef"></script>
+  <script defer src="./js/oxherding.js?v=7363c7c4d7c3" fetchpriority="low"></script>
   <script defer src="./js/site.js?v=d2d789e5bf29" onerror="document.documentElement.classList.remove('js-ready'); delete document.documentElement.dataset.motion"></script>
 </head>
 
@@ -66,7 +67,7 @@
 
       <header class="hero-meta">
         <a href="#profile" class="hero-name" aria-label="Kagayaki Kawabata">
-          <span>Kagayaki Kawabata<small lang="ja">河畠 輝</small></span>
+          <span>Kagayaki Kawabata<img class="hanko" src="./kagakawa-hanko.png" width="40" height="40" alt=""><small lang="ja">河畠 輝</small></span>
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="hero-index" aria-label="Menu">
           <span></span><span></span>
@@ -88,7 +89,7 @@
         <div class="hero-lines" role="group" aria-label="I chased success, chased truth, and came home to the everyday.">
           <p><a href="#zone-1"><span>I chased</span> <span>success,</span></a></p>
           <p><a href="#zone-2"><span>chased</span> <span>truth,</span></a></p>
-          <p><a href="#zone-3"><span>and came home</span> <span>to the everyday.</span><img class="hanko" src="./kagakawa-hanko.png" width="40" height="40" alt=""></a></p>
+          <p><a href="#zone-3"><span>and came home</span> <span>to the everyday.</span></a></p>
         </div>
       </div>
 
@@ -780,7 +781,26 @@
 
   <!-- ── FOOTER (縁) ── -->
   <footer class="footer" id="contact" aria-label="Connect">
-    <canvas class="ink-field" data-scene="14" aria-hidden="true"></canvas>
+    <figure class="ox-scroll" aria-label="Ten Oxherding Pictures" hidden>
+      <span class="ox-title" aria-hidden="true">Ten Oxherding Pictures</span>
+      <canvas width="560" height="356" role="img" aria-label="A herder searches for an ox, rides it home, and returns to meet people in the world."></canvas>
+      <figcaption>
+        <button class="ox-prev" type="button" aria-label="Previous scene">
+          <svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="currentColor" aria-hidden="true"><path d="M23 7H2l6-5"/></svg>
+        </button>
+        <button type="button" class="ox-play" aria-describedby="ox-caption" data-play="Play animation" data-pause="Pause animation" aria-label="Pause animation">
+          <span class="ox-count" aria-hidden="true"><span>01</span> / 10</span>
+          <span class="ox-caption" id="ox-caption"></span>
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+            <path class="ox-pause-glyph" d="M3 2h1v8H3zm5 0h1v8H8z"/>
+            <path class="ox-play-glyph" d="M3 1.6 10 6 3 10.4Z"/>
+          </svg>
+        </button>
+        <button class="ox-next" type="button" aria-label="Next scene">
+          <svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 7H22l-6-5"/></svg>
+        </button>
+      </figcaption>
+    </figure>
     <div class="footer-kicker"><span aria-hidden="true">縁</span><span lang="en">CONTACT</span></div>
     <p class="footer-intro">If something here speaks to you, say hello.</p>
 
