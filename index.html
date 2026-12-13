@@ -35,10 +35,10 @@
     }
   </script>
   <link rel="stylesheet" href="./css/tokens.css?v=f2fd10add24c">
-  <link rel="stylesheet" href="./css/site.css?v=4915fc4e22bc">
+  <link rel="stylesheet" href="./css/site.css?v=28dad8173103">
   <script defer src="./js/cosmos.js?v=777ffc1f7fef"></script>
   <script defer src="./js/oxherding.js?v=7363c7c4d7c3" fetchpriority="low"></script>
-  <script defer src="./js/site.js?v=d2d789e5bf29" onerror="document.documentElement.classList.remove('js-ready'); delete document.documentElement.dataset.motion"></script>
+  <script defer src="./js/site.js?v=998516da930b" onerror="document.documentElement.classList.remove('js-ready'); delete document.documentElement.dataset.motion"></script>
 </head>
 
 <body>
@@ -72,11 +72,12 @@
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="hero-index" aria-label="Menu">
           <span></span><span></span>
         </button>
-        <nav class="hero-index" id="hero-index" aria-label="On this page">
+        <nav class="hero-index" id="hero-index" aria-label="Main menu">
           <a href="#profile">Profile</a>
           <a href="#zone-1">My story</a>
           <a href="#practices">Practice</a>
           <a href="#contact">Connect</a>
+          <a class="walk-nav" href="./walking-coaching/">Walking coaching<span aria-hidden="true">→</span></a>
         </nav>
         <nav class="language" aria-label="Page language">
           <a href="https://kagakawa.com/jp/" lang="ja" hreflang="ja" aria-label="日本語に切り替える">JP</a><span aria-hidden="true">/</span>
@@ -781,6 +782,30 @@
 
   <!-- ── FOOTER (縁) ── -->
   <footer class="footer" id="contact" aria-label="Connect">
+    <section class="walk-invite" aria-labelledby="walk-title">
+      <div class="walk-frame" aria-hidden="true">
+        <div class="walk-forest" data-season="1">
+          <canvas class="ridge"></canvas>
+          <canvas class="depth"></canvas>
+          <canvas class="drift"></canvas>
+          <canvas class="light"></canvas>
+          <canvas class="woodland"></canvas>
+        </div>
+      </div>
+      <div class="walk-copy">
+        <p class="walk-label">Walking coaching</p>
+        <h2 id="walk-title">Walk with me.</h2>
+        <p class="walk-description">A morning walk, just the two of us.<br>Let’s talk about what’s on your mind.</p>
+        <p class="walk-terms"><span>Two hours</span><span>Free</span><span>4 per month by lottery</span></p>
+        <a class="walk-link" href="./walking-coaching/">
+          <span class="sr-only">Walking coaching — </span>View the walk and apply
+          <svg width="38" height="14" viewBox="0 0 38 14" fill="none" stroke="currentColor" aria-hidden="true">
+            <path d="M1 7h35l-7-5"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
     <figure class="ox-scroll" aria-label="Ten Oxherding Pictures" hidden>
       <span class="ox-title" aria-hidden="true">Ten Oxherding Pictures</span>
       <canvas width="560" height="356" role="img" aria-label="A herder searches for an ox, rides it home, and returns to meet people in the world."></canvas>
@@ -840,7 +865,6 @@
           rel="noopener noreferrer">Facebook</a>
         <a class="footer-link" href="https://www.messenger.com/t/kagakawa" target="_blank"
           rel="noopener noreferrer">Messenger</a>
-        <a class="footer-link" href="./walking-coaching/">Walking coaching</a>
         <a class="footer-link" href="https://note.com/futurehuman/n/n4a0d86b4c42c" target="_blank"
           rel="noopener noreferrer">About me on note</a>
       </div>
@@ -849,6 +873,7 @@
     <p class="footer-sign">
       <span lang="en">KAGAYAKI KAWABATA</span>
       <img class="hanko" src="./kagakawa-hanko.png" width="40" height="40" alt="Kagayaki’s red seal" loading="lazy" decoding="async">
+      <a class="walk-return" href="./walking-coaching/">Walking coaching details and application <span aria-hidden="true">→</span></a>
     </p>
 
     <nav class="footer-foot" aria-label="Language">
