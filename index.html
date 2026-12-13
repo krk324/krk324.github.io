@@ -4,141 +4,186 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kagayaki Kawabata — KAGAYAKI KAWABATA</title>
+  <title>Kagayaki Kawabata — A Life in Three Chapters</title>
   <meta name="description"
-    content="Exploring and practicing consciousness transformation and post-capitalist possibilities in the age of the singularity through technology, life stories, local communities, and Japanese culture. Podcaster, ICF-certified Executive Coach, Director at WA108 Inc. and ao. inc.">
+    content="Kagayaki Kawabata, podcaster, ICF-certified executive coach and director at WA108 and ao. Exploring how technology, life stories, local communities and Japanese culture can change how we live in the age of AI.">
   <meta name="author" content="Kagayaki Kawabata">
   <meta name="keywords"
-    content="Kagayaki Kawabata, Kaga Kawabata, consciousness transformation, mental wellness, coaching, podcast, STORYS.JP, WA108, ao inc., singularity, Japan">
+    content="Kagayaki Kawabata, Kaga Kawabata, consciousness, mental wellness, coaching, podcast, STORYS.JP, WA108, ao inc., singularity, Japan">
   <link rel="canonical" href="https://kagakawa.com/">
+  <link rel="alternate" hreflang="ja" href="https://kagakawa.com/jp/">
+  <link rel="alternate" hreflang="en" href="https://kagakawa.com/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kagakawa.com/">
   <meta property="og:site_name" content="KAGAYAKI KAWABATA">
-  <meta property="og:title" content="Kagayaki Kawabata — KAGAYAKI KAWABATA">
-  <meta property="og:description"
-    content="Exploring consciousness transformation and post-capitalist possibilities in the age of the singularity through technology, life stories, local communities, and Japanese culture.">
+  <meta property="og:title" content="Kagayaki Kawabata — A Life in Three Chapters">
+  <meta property="og:description" content="Through technology, life stories, local communities and Japanese culture, I explore how consciousness changes and what might come after capitalism as we approach the singularity.">
   <meta property="og:image" content="https://kagakawa.com/profile.jpg">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@kagayakimann">
-  <meta name="twitter:title" content="Kagayaki Kawabata — KAGAYAKI KAWABATA">
-  <meta name="twitter:description"
-    content="Exploring consciousness transformation and post-capitalist possibilities in the age of the singularity through technology, life stories, local communities, and Japanese culture.">
+  <meta name="twitter:title" content="Kagayaki Kawabata — A Life in Three Chapters">
+  <meta name="twitter:description" content="Through technology, life stories, local communities and Japanese culture, I explore how consciousness changes and what might come after capitalism as we approach the singularity.">
   <meta name="twitter:image" content="https://kagakawa.com/profile.jpg">
-  <script>document.documentElement.classList.add('js-ready');</script>
-  <link rel="stylesheet" href="./css/tokens.css?v=f2fd10add2">
-  <link rel="stylesheet" href="./css/site.css?v=58c4653fa4">
-  <script defer src="./js/site.js?v=167d1dece2" onerror="document.documentElement.classList.remove('js-ready')"></script>
+  <meta name="theme-color" content="#090909">
+  <link rel="icon" href="./images/favicon.png">
+  <link rel="preload" href="./fonts/zen-old-mincho-regular.woff2?v=0f147b93bb97" as="font" type="font/woff2" crossorigin>
+  <script>
+    document.documentElement.classList.add('js-ready');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.dataset.motion = 'on';
+    }
+  </script>
+  <link rel="stylesheet" href="./css/tokens.css?v=f2fd10add24c">
+  <link rel="stylesheet" href="./css/site.css?v=7d1e1d9b06d8">
+  <script defer src="./js/cosmos.js?v=f6ec690a2e83"></script>
+  <script defer src="./js/site.js?v=d2d789e5bf29" onerror="document.documentElement.classList.remove('js-ready'); delete document.documentElement.dataset.motion"></script>
 </head>
 
 <body>
-
   <a class="skip-link" href="#profile">Skip to content</a>
   <div class="paper-grain" aria-hidden="true"></div>
   <div class="progress-line" aria-hidden="true"></div>
   <nav class="chapter-nav" aria-label="Chapters">
     <span class="nav-caption" aria-hidden="true">INDEX</span>
-    <a href="#profile" aria-label="Profile"><span>序</span><span class="nav-title">Profile</span></a>
-    <a href="#zone-1" aria-label="I — Chasing success"><span>一</span><span class="nav-title">Chasing success</span></a>
-    <a href="#zone-2" aria-label="II — Chasing truth"><span>二</span><span class="nav-title">Chasing truth</span></a>
-    <a href="#zone-3" aria-label="III — Back to the everyday"><span>三</span><span class="nav-title">Back to the everyday</span></a>
-    <a href="#practices" aria-label="Present practice"><span>営</span><span class="nav-title">Practice</span></a>
-    <a href="#contact" aria-label="Connect"><span>縁</span><span class="nav-title">Connect</span></a>
+    <a href="#profile" aria-label="Profile"><span aria-hidden="true">序</span><span class="nav-title">Profile</span></a>
+    <a href="#zone-1" aria-label="I — Chasing success"><span aria-hidden="true">一</span><span class="nav-title">Chasing success</span></a>
+    <a href="#zone-2" aria-label="II — Chasing truth"><span aria-hidden="true">二</span><span class="nav-title">Chasing truth</span></a>
+    <a href="#zone-3" aria-label="III — Back to the everyday"><span aria-hidden="true">三</span><span class="nav-title">Back to the everyday</span></a>
+    <a href="#practices" aria-label="Practice"><span aria-hidden="true">営</span><span class="nav-title">Practice</span></a>
+    <a href="#contact" aria-label="Connect"><span aria-hidden="true">縁</span><span class="nav-title">Connect</span></a>
   </nav>
 
-
-  <!-- HERO -->
-  <section class="hero" id="top" aria-label="Beginning">
-    <header class="hero-meta">
-      <a href="#profile" class="hero-name">KAGAYAKI KAWABATA</a>
-      <span class="hero-concept" aria-hidden="true">空 <span>— KŪ</span></span>
-    </header>
-    <svg class="enso" viewBox="0 0 560 560" fill="none" aria-hidden="true">
-      <path class="enso-main" pathLength="1" d="M 351 61 C 455 90 506 185 488 288 C 470 398 369 475 253 466 C 134 458 66 365 74 256 C 82 148 169 70 280 64" />
-      <path class="enso-fine" d="M 350 57 C 461 87 511 188 491 291 C 470 404 365 480 250 470 C 131 459 63 363 72 252 C 81 146 173 67 279 66" />
-    </svg>
-    <div class="hero-lines" role="group" aria-label="Chased success, chased truth — and landed back in the everyday.">
-      <p>Chased success,</p>
-      <p>chased truth —</p>
-      <p>and landed back in the everyday.</p>
-    </div>
-    <svg class="hero-stroke" width="2" height="72" viewBox="0 0 2 72" aria-hidden="true">
-      <line x1="1" y1="0" x2="1" y2="72" stroke="currentColor" stroke-width="1" style="color:var(--c-stone-6);" />
-    </svg>
-    <p class="hero-edition" aria-hidden="true">A LIFE IN THREE CHAPTERS</p>
-    <a id="scroll-indicator" href="#profile" aria-label="Continue to profile">
-      <span>scroll</span>
-      <div id="scroll-arrow">
-        <svg width="14" height="36" viewBox="0 0 14 36" aria-hidden="true">
-          <line x1="7" y1="0" x2="7" y2="28" stroke="currentColor" stroke-width="1" style="color:var(--c-stone-3);" />
-          <polyline points="2,24 7,30 12,24" stroke="currentColor" stroke-width="1" fill="none" style="color:var(--c-stone-3);" />
-        </svg>
+  <!-- 星の円相から、日常の墨の円相へ。 -->
+  <section class="overture" id="top" aria-label="Opening">
+    <div class="hero">
+      <div class="scene">
+        <div class="sky">
+          <img class="horizon" src="./images/ku/enso-points.webp?v=c9e0ff62557e" alt="A lone figure stands on still water, facing an ensō drawn in starlight." width="1600" height="1230" decoding="async" fetchpriority="low">
+          <canvas class="stardust" data-scene="0" aria-hidden="true"></canvas>
+        </div>
       </div>
-    </a>
+
+      <header class="hero-meta">
+        <a href="#profile" class="hero-name" aria-label="Kagayaki Kawabata">
+          <span>Kagayaki Kawabata<small lang="ja">河畠 輝</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="hero-index" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+        <nav class="hero-index" id="hero-index" aria-label="On this page">
+          <a href="#profile">Profile</a>
+          <a href="#zone-1">My story</a>
+          <a href="#practices">Practice</a>
+          <a href="#contact">Connect</a>
+        </nav>
+        <nav class="language" aria-label="Page language">
+          <a href="https://kagakawa.com/jp/" lang="ja" hreflang="ja" aria-label="日本語に切り替える">JP</a><span aria-hidden="true">/</span>
+          <span aria-current="page">EN</span>
+        </nav>
+      </header>
+
+      <div class="hero-copy">
+        <div class="edition-frame"><p class="hero-edition" lang="en">A LIFE IN THREE CHAPTERS</p></div>
+        <div class="hero-lines" role="group" aria-label="I chased success, chased truth, and came home to the everyday.">
+          <p><a href="#zone-1"><span>I chased</span> <span>success,</span></a></p>
+          <p><a href="#zone-2"><span>chased</span> <span>truth,</span></a></p>
+          <p><a href="#zone-3"><span>and came home</span> <span>to the everyday.</span><img class="hanko" src="./kagakawa-hanko.png" width="40" height="40" alt=""></a></p>
+        </div>
+      </div>
+
+      <a id="scroll-indicator" href="#profile" aria-label="Continue to profile">
+        <svg width="20" height="48" viewBox="0 0 20 48" fill="none" stroke="currentColor" aria-hidden="true">
+          <path d="M10 1V46L3 36"/>
+        </svg>
+        <span lang="en">scroll</span>
+      </a>
+      <button class="motion" type="button" aria-label="Animation" aria-pressed="false" hidden>
+        <span class="motion-label" lang="en">MOTION OFF</span>
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" fill="currentColor">
+          <circle cx="18" cy="18" r="17" fill="none" stroke="currentColor"/>
+          <path class="pause" d="M14.5 13H16.5V23H14.5ZM19.5 13H21.5V23H19.5Z"/>
+          <path class="play" d="M15 12L24 18L15 24Z"/>
+        </svg>
+      </button>
+    </div>
   </section>
 
   <!-- PRELUDE -->
-  <section class="prelude" id="profile" tabindex="-1" aria-label="Profile">
-    <div class="name-block">
-      <p class="name-romaji">KAGAYAKI KAWABATA</p>
-      <h1 class="name-jp">Kagayaki Kawabata</h1>
-      <p class="name-role">Podcaster / Executive Coach / Dad</p>
-      <p class="name-company">Director, WA108 Inc. / Director, ao. inc.</p>
+  <section class="prelude spread" id="profile" tabindex="-1" aria-label="Profile">
+    <div class="byline">
+      <div class="portrait">
+        <canvas class="ink-field" data-scene="8" aria-hidden="true"></canvas>
+        <img src="./profile.jpg" alt="Kagayaki Kawabata" width="400" height="400" loading="lazy" decoding="async">
+      </div>
+      <div class="name-block">
+        <p class="name-romaji" lang="ja">河畠 輝</p>
+        <h1 class="name-jp">Kagayaki Kawabata</h1>
+        <p class="name-role">Podcaster / Executive Coach / Dad</p>
+        <p class="name-company">Director, WA108 Inc. / Director, ao. inc.</p>
+      </div>
+      <nav class="name-social" aria-label="SNS links">
+        <a href="https://twitter.com/kagayakimann" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://instagram.com/kagayakiman" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/in/kagakawabata" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://m.facebook.com/profile.php?id=100000652354295" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://note.com/futurehuman" target="_blank" rel="noopener noreferrer">note</a>
+      </nav>
     </div>
-  </section>
-
-  <section class="tagline">
-    <nav class="name-social" aria-label="Social links">
-      <a href="https://twitter.com/kagayakimann" target="_blank" rel="noopener noreferrer">X</a>
-      <a href="https://instagram.com/kagayakiman" target="_blank" rel="noopener noreferrer">Instagram</a>
-      <a href="https://www.linkedin.com/in/kagakawabata" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="https://m.facebook.com/profile.php?id=100000652354295" target="_blank" rel="noopener noreferrer">Facebook</a>
-      <a href="https://note.com/futurehuman" target="_blank" rel="noopener noreferrer">note</a>
-    </nav>
-  </section>
-
-  <section class="profile-overview" aria-label="Profile and career">
-    <div class="fragment profile-fragment">
+    <div class="profile-overview fragment profile-fragment">
       <div class="profile-heading">
-        <span class="frag-text">PROFILE</span>
+        <span aria-hidden="true">序</span><span lang="en">PROFILE</span>
       </div>
       <div class="profile-summary">
-        <h2 class="overview-title">Supporting healthy transformation in people and society through business, AI, management, and mental coaching.</h2>
+        <h2 class="overview-title"><span>I help people and communities thrive</span> <span>through the businesses I build and run,</span> <span>my work with AI,</span> <span>and one-on-one coaching.</span></h2>
         <p class="overview-body">
-          After working at Coincheck in its early days, joining ExaWizards through its IPO, and building and supporting multiple ventures, I now serve as a Director at WA108 Inc., overseeing STORYS media operations and overall direction, and as a Director at ao. inc., leading its multi-store business. Through podcasts, executive coaching, and AI advisory work, I explore and practice inner transformation, sustainable business, and local community.
+          I joined Coincheck in its early days, worked at ExaWizards through its IPO, and started and supported several businesses. Today, as a director at WA108, I oversee STORYS and set its editorial direction. At ao., I’m a director responsible for our salons. Through podcasting, executive coaching and advising companies on AI, I explore how people change from within and what sustains businesses and local communities over time.
         </p>
       </div>
       <div class="career-snapshot">
         <button type="button" class="fragment-toggle career-toggle" id="fragment-toggle-1" disabled aria-expanded="true" aria-controls="fragment-detail-1">
-          <span class="snapshot-label">CAREER / CURRENT WORK</span>
+          <span class="snapshot-label">Career and current roles</span>
           <span class="toggle-icon" aria-hidden="true"></span>
         </button>
         <section class="fragment-detail" id="fragment-detail-1" aria-labelledby="fragment-toggle-1">
           <div>
             <div class="frag-inner">
               <ul class="career-list">
-                <li><span class="career-year">2026 — Now</span><span><span class="career-where">WA108 Inc. / STORYS.JP</span><span class="career-role"> — Founder / Director</span></span></li>
-                <li><span class="career-year">2025 — Now</span><span><span class="career-where">Creative2</span><span class="career-role"> — AI Advisor</span></span></li>
-                <li><span class="career-year">2022 — Now</span><span><span class="career-where">ao. inc.</span><span class="career-role"> — Director</span></span></li>
-                <li><span class="career-year">2022 — Now</span><span><span class="career-where">G's Academy</span><span class="career-role"> — Mentor</span></span></li>
-                <li><span class="career-year">2020 – 2024</span><span><span class="career-where">ExaWizards</span><span class="career-role"> — Product Manager / UX Designer</span></span></li>
-                <li><span class="career-year">2018 – 2019</span><span><span class="career-where">IssueHunt Inc.</span><span class="career-role"> — COO / UI-UX Designer / Growth</span></span></li>
-                <li><span class="career-year">2018</span><span><span class="career-where">Tradecraft (San Francisco)</span><span class="career-role"> — Product Designer</span></span></li>
-                <li><span class="career-year">2016 – 2018</span><span><span class="career-where">Coincheck</span><span class="career-role"> — 2nd hire → Global Alliance Lead → Advisor</span></span></li>
-                <li><span class="career-year">2015 — Now</span><span><span class="career-where">Independent</span><span class="career-role"> — PM / Executive Coach / Angel Investor / AI Advisor / Podcaster</span></span></li>
-                <li><span class="career-year">2015</span><span><span class="career-where">Samurai Engineer Bootcamp</span><span class="career-role"> — Instructor</span></span></li>
+                <li><span class="career-year">2026 – Present</span><span><span
+                      class="career-where">WA108 Inc. / STORYS.JP</span><span class="career-role"> — Co-founder and director</span></span>
+                </li>
+                <li><span class="career-year">2025 – Present</span><span><span class="career-where">Creative2</span><span
+                      class="career-role"> — AI advisor</span></span></li>
+                <li><span class="career-year">2022 – Present</span><span><span class="career-where">ao. inc.</span><span
+                      class="career-role"> — Director</span></span></li>
+                <li><span class="career-year">2022 – Present</span><span><span class="career-where">G's ACADEMY</span><span
+                      class="career-role"> — Mentor</span></span></li>
+                <li><span class="career-year">2020 – 2024</span><span><span class="career-where">ExaWizards</span><span
+                      class="career-role"> — Product manager / UX designer</span></span></li>
+                <li><span class="career-year">2018 – 2019</span><span><span class="career-where">IssueHunt Inc.</span><span
+                      class="career-role"> — COO / UI and UX design / Growth</span></span></li>
+                <li><span class="career-year">2018</span><span><span class="career-where">Tradecraft, San Francisco</span><span
+                      class="career-role"> — Product designer</span></span></li>
+                <li><span class="career-year">2016 – 2018</span><span><span class="career-where">Coincheck</span><span
+                      class="career-role"> — Second hire → Head of international business development → Advisor</span></span></li>
+                <li><span class="career-year">2015 – Present</span><span><span class="career-where">Independent</span><span
+                      class="career-role"> — Product manager / Executive coach / Angel investor / AI advisor / Podcaster</span></span></li>
+                <li><span class="career-year">2015</span><span><span class="career-where">Samurai Engineer</span><span
+                      class="career-role"> — Instructor</span></span></li>
                 <li><span class="career-year">2014 – 2016</span><span><span class="career-where">HACKMAI (Chicago) / BRIGHT CLASS (Tokyo)</span><span class="career-role"> — Founder</span></span></li>
-                <li><span class="career-year">2013 – 2014</span><span><span class="career-where">BEENOS</span><span class="career-role"> — Venture Investment Associate</span></span></li>
-                <li><span class="career-year">2010 – 2011</span><span><span class="career-where">Nomura Research Institute</span><span class="career-role"> — System Analyst</span></span></li>
+                <li><span class="career-year">2013 – 2014</span><span><span class="career-where">BEENOS</span><span
+                      class="career-role"> — Venture investment associate</span></span></li>
+                <li><span class="career-year">2010 – 2011</span><span><span class="career-where">Nomura Research Institute</span><span
+                      class="career-role"> — Systems analyst</span></span></li>
               </ul>
               <h3 class="skills-label">Skills</h3>
               <div class="skills-list">
-                <span>New Business Development</span><span class="skill-sep">/</span>
-                <span>Product Management</span><span class="skill-sep">/</span>
-                <span>Digital Product Design</span><span class="skill-sep">/</span>
-                <span>Web Development</span><span class="skill-sep">/</span>
-                <span>Venture Investment</span><span class="skill-sep">/</span>
-                <span>AI Advisory</span>
+                <span>New business development</span><span class="skill-sep">/</span>
+                <span>Product management</span><span class="skill-sep">/</span>
+                <span>Digital product design</span><span class="skill-sep">/</span>
+                <span>Web development</span><span class="skill-sep">/</span>
+                <span>Venture investing</span><span class="skill-sep">/</span>
+                <span>AI advisory</span>
               </div>
             </div>
           </div>
@@ -148,498 +193,567 @@
   </section>
 
   <!-- MAIN NARRATIVE -->
-  <main class="main" aria-label="Life story">
+  <main class="main" id="story" tabindex="-1">
 
-    <!-- ── ZONE I: Chasing success ── -->
+    <!-- ── ZONE 1: 一 成功を追う ── -->
     <section class="zone" id="zone-1" aria-labelledby="zone-title-1">
       <header class="zone-head">
-        <span class="zone-kanji" aria-hidden="true">一</span>
-        <h2 class="zone-sub" id="zone-title-1">I  Chasing success</h2>
+        <div class="vignette">
+          <img src="./images/ku/chapter-1.webp?v=2df4fc32fc34" width="1000" height="800" loading="lazy" decoding="async" alt="">
+          <canvas class="ink-field" data-scene="1" aria-hidden="true"></canvas>
+        </div>
+        <h2 class="zone-sub" id="zone-title-1"><span lang="ja">一</span> Chasing success</h2>
       </header>
-      <span class="zone-stroke" aria-hidden="true"></span>
-
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-2" disabled aria-expanded="true" aria-controls="fragment-detail-2">
-          <span class="frag-text">Born where gunshots echoed through the streets</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-2" aria-labelledby="fragment-toggle-2">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Born in a corner of Chicago where gunshots were part of daily life. Roots in Toyama. My father ran a Japanese restaurant in that same neighborhood, and I grew up watching "Japan" from the other side of his counter. What my parents told me, they told me only one thing — "make money." Somewhere along the way, those words turned into a vague, unshakable hunger for success.</p>
+      <div class="stories">
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-2" disabled aria-expanded="true" aria-controls="fragment-detail-2">
+              <span class="frag-text">Growing up with the sound<wbr> of gunfire in Chicago</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-2" aria-labelledby="fragment-toggle-2">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>I was born in a part of Chicago where hearing gunshots was an everyday thing. My family’s roots are in Toyama. My father ran a Japanese restaurant in our neighborhood, and the Japan I knew as a child was the one I saw across the counter. My parents had one piece of advice for me. “Make money.” Somewhere along the way, those words grew into a hunger for a success I couldn’t quite define.</p>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-3" disabled aria-expanded="true" aria-controls="fragment-detail-3">
-          <span class="frag-text">From corporate career, to a CEO's right hand, to founding my own</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-3" aria-labelledby="fragment-toggle-3">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Drawn by a lifelong fascination with Japan, I joined Nomura Research Institute as a new grad. The way young people today look to Silicon Valley, Japan back then felt to me like the most innovative country in the world. But growing up too freely in America had left me completely out of sync with Japanese corporate culture — I quit after a year.</p>
-                <p>I went back to the US and earned a master's at business school. At the Boston Career Forum I met the president of BEENOS, was drawn to the way he carried himself as a founder, and threw myself into his office as his right hand. Meeting founder after founder as a VC associate, I could no longer contain my own urge to build.</p>
-                <p>I left BEENOS, passed through the US programming bootcamp General Assembly, and finally founded my own company — a bento delivery service I shut down after foreseeing Uber Eats' expansion. The next move I chose was a matching app, in a space still viewed with suspicion as "that dating stuff." I co-founded it with a former NRI colleague.</p>
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-3" disabled aria-expanded="true" aria-controls="fragment-detail-3">
+              <span class="frag-text">A corporate job,<wbr> a seat beside a CEO,<wbr> then a company of my own</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-3" aria-labelledby="fragment-toggle-3">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>I was so taken with Japan that I joined Nomura Research Institute straight out of college. I looked at Japan the way young people look at Silicon Valley today. To me, it was the most innovative place in the world. But I’d grown up with a lot of freedom in the US, and I never found my footing in Japanese corporate life. I quit after a year.</p>
+                  <p>Back in the US, I earned a master’s degree in business. At the Boston Career Forum, I met the president of BEENOS. Something about the way he approached entrepreneurship made me want to follow him everywhere, even if it meant carrying his bags. I joined his office. As a venture capital associate, I met so many founders that I couldn’t shake the urge to start a company myself.</p>
+                  <p>I left BEENOS, learned to code at General Assembly in the US and finally started my own business, a bento delivery service. When I saw Uber Eats coming, I closed it down. Next, a former colleague from Nomura and I built a dating app, back when people still thought meeting someone online was a little shady.</p>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-4" disabled aria-expanded="true" aria-controls="fragment-detail-4">
-          <span class="frag-text">¥50 billion vanished overnight</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-4" aria-labelledby="fragment-toggle-4">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Behind "I want to start something" was always a deeper hunger: I want to succeed. While running my own ventures, I began working with Coincheck — still just a handful of people. The founder was an exceptionally talented engineer. The account sign-up UX was simple and genuinely close to its users. When the market moved, this would win — I shut down my own services and went all in. As the second hire, I led international business development, marketing, HR, and web.</p>
-                <p>Every day was a tightrope walk. An endless mountain of tasks processed like a machine. Cryptocurrency had been dismissed as a scam until just recently — yet by selling nothing but electronic data, the company began earning hundreds of millions of yen a day. It felt like it would grow forever. My senses were going numb.</p>
-                <p>Then one morning, ¥50 billion vanished overnight in a hack. Leading the international coordination to trace the stolen funds, one question kept circling in my head. We had only been chasing our own success. Was there any happiness in it for the users or the team? Could I even say I was happy myself?</p>
-                <p>I left after the acquisition. When the illusion of money fell away, what remained in my hands was a question.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://blockchainindustrygroup.org/coincheck-japans-largest-cryptocurrency-exchange-bitcoin-payment-processor/"
-                  target="_blank" rel="noopener noreferrer" class="frag-link">Coincheck — Blockchain Industry Group</a>
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-4" disabled aria-expanded="true" aria-controls="fragment-detail-4">
+              <span class="frag-text">¥50 billion disappeared<wbr> overnight</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-4" aria-labelledby="fragment-toggle-4">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>Beneath “I want to start a company” was a much stronger desire. I wanted to succeed. I started working with Coincheck while I was still running my own businesses. There were only a few of us. The founder was an exceptional engineer, and opening an account was almost effortless. If the market took off, I knew we could win. I shut down all my services and went all in as the second hire. I led international business development and pitched in wherever I could, from marketing and recruiting to sales and web development.</p>
+                  <p>Every day felt like walking a tightrope. I worked through a mountain of tasks like a machine. People had been calling cryptocurrency a scam just a short while earlier. In a little over a year, selling those bits of data was bringing the company hundreds of millions of yen a day. I’d gone so numb that I could almost believe we’d keep growing forever.</p>
+                  <p data-turn>One morning we learned that a hack had wiped out roughly ¥50 billion overnight. As I led the effort to trace the funds with international agencies, I kept thinking about how caught up we’d been in our own success. Had any of it made our customers or our team happy? Could I even say I’d been happy?</p>
+                  <p>I left after the acquisition. When the illusion of money fell away, I was left with a question.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://blockchainindustrygroup.org/coincheck-japans-largest-cryptocurrency-exchange-bitcoin-payment-processor/"
+                    target="_blank" rel="noopener noreferrer" class="frag-link">Coincheck — Blockchain Industry Group</a>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-5" disabled aria-expanded="true" aria-controls="fragment-detail-5">
-          <span class="frag-text">Crossed the ocean chasing a bigger meaning</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-5" aria-labelledby="fragment-toggle-5">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>After the illusion of money fell apart, I wanted to meet people working for something larger than themselves, and crossed the ocean to Silicon Valley. I studied product design and management at Tradecraft, and supported startups in both the US and Japan.</p>
-                <p>But what I actually saw was a world where financial success outweighed meaning. Funding rounds, inner circles, valuation games. An ecosystem where everyone said "make the world better" while making money came first. At heart, it was the same scenery I had already seen at Coincheck.</p>
-                <p>I had lost interest in growing companies altogether. The only question that stayed with me was this: how do people actually become happy?</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://note.com/futurehuman/n/nfea5ae39709f" target="_blank" rel="noopener noreferrer"
-                  class="frag-link">Silicon Valley diary (note)</a>
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-5" disabled aria-expanded="true" aria-controls="fragment-detail-5">
+              <span class="frag-text">To Silicon Valley,<wbr> looking for purpose<wbr> and another shot at success</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-5" aria-labelledby="fragment-toggle-5">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>I wanted to meet people working for something larger than themselves. So I headed to Silicon Valley, studied product design and management at Tradecraft, and worked with startups in Japan and the US.</p>
+                  <p>What I saw was an ecosystem built around raising money, getting into the right circles and driving up valuations. People talked about making the world a better place. When it came time to make decisions, money came first. I recognized the view from Coincheck.</p>
+                  <p>By then I’d lost interest in growing a company for its own sake. Just one question stayed with me. What actually makes us happy?</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://note.com/futurehuman/n/nfea5ae39709f" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">My time in Silicon Valley</a>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </div>
       </div>
     </section>
 
     <!-- breath 1→2 -->
-    <section class="breath" aria-hidden="false">
-      <svg class="breath-stroke" width="56" height="2" viewBox="0 0 56 2" aria-hidden="true">
-        <line x1="0" y1="1" x2="56" y2="1" />
-      </svg>
-      <p>Just for a moment, I held success in my hands.</p>
-      <p>But it left me unfulfilled.</p>
+    <section class="breath crossing">
+      <canvas class="ink-field" data-scene="4" aria-hidden="true"></canvas>
+      <span class="breath-mark" aria-hidden="true"></span>
+      <p>For a moment, I held success in my hands.</p>
+      <p>It left me unfulfilled.</p>
     </section>
 
-    <!-- ── ZONE II: Chasing truth ── -->
+    <!-- ── ZONE 2: 二 真理を追う ── -->
     <section class="zone" id="zone-2" aria-labelledby="zone-title-2">
       <header class="zone-head">
-        <span class="zone-kanji" aria-hidden="true">二</span>
-        <h2 class="zone-sub" id="zone-title-2">II  Chasing truth</h2>
+        <div class="vignette">
+          <img src="./images/ku/chapter-2.webp?v=3c3322388dce" width="1000" height="800" loading="lazy" decoding="async" alt="">
+          <canvas class="ink-field" data-scene="2" aria-hidden="true"></canvas>
+        </div>
+        <h2 class="zone-sub" id="zone-title-2"><span lang="ja">二</span> Chasing truth</h2>
       </header>
-      <span class="zone-stroke" aria-hidden="true"></span>
-
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-6" disabled aria-expanded="true" aria-controls="fragment-detail-6">
-          <span class="frag-text">Tried everything I'd ever wanted to</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-6" aria-labelledby="fragment-toggle-6">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>I set down both money and success for a while. There was no set path anymore. I released music on Spotify, devoured philosophy and cosmology — I simply did whatever I'd ever wanted to do.</p>
-                <p>Maybe happiness isn't in outside approval, but somewhere inside me. The one who had pursued that question deepest, and longest, was the Buddha. I wanted to taste "awakening" through my own body.</p>
+      <div class="stories">
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-6" disabled aria-expanded="true" aria-controls="fragment-detail-6">
+              <span class="frag-text">Everything I’d ever<wbr> wanted to try</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-6" aria-labelledby="fragment-toggle-6">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>I put money and success aside for a while. There was no set path anymore. I made my singing debut on Spotify, devoured books on philosophy and cosmology, and tried everything I’d been curious about.</p>
+                  <p>What if the happiness I’d been looking for in other people’s approval was somewhere inside me? The person who’d followed that question furthest and longest, I thought, was the Buddha. I wanted to feel what awakening was like in my own body.</p>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-7" disabled aria-expanded="true" aria-controls="fragment-detail-7">
-          <span class="frag-text">Twelve days without speaking to anyone</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-7" aria-labelledby="fragment-toggle-7">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Twelve days of Vipassana meditation at Dhamma Dicchā. In total silence, I observed only what was happening inside me.</p>
-                <p>I thought I had already let go. Of money, of success, of titles. And still something wasn't filled — the reason lived deeper. What had been driving me was a feeling of fear and anxiety: "If I don't succeed, I won't be seen." Wealth, fame, recognition — everything my twenties self had craved. I felt all of it drain away, quietly.</p>
-                <p>From here, I want to live in the feeling of love. The one thing those twelve silent days gave me was that single point. Ever since, a morning meditation has stayed with me.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://note.com/futurehuman/n/n32259e5833fd" target="_blank" rel="noopener noreferrer"
-                  class="frag-link">My Vipassana retreat (note)</a>
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-7" disabled aria-expanded="true" aria-controls="fragment-detail-7">
+              <span class="frag-text">Twelve days<wbr> without a word</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-7" aria-labelledby="fragment-toggle-7">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>I spent twelve days practicing Vipassana meditation at Dhamma Dicchā. In complete silence, I watched what was happening inside me.</p>
+                  <p>I thought I’d let go of money, success and titles. Why did I still feel so empty? Underneath it all, I found the fear that nobody would accept me unless I succeeded. Wealth, fame, recognition. Everything I’d wanted in my twenties seemed to drain away in a single, quiet rush.</p>
+                  <p>Those twelve days left me with one clear wish. I wanted to live from a place of love. I’ve meditated every morning since.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://note.com/futurehuman/n/n32259e5833fd" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">My Vipassana retreat</a>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-8" disabled aria-expanded="true" aria-controls="fragment-detail-8">
-          <span class="frag-text">Even solving social problems was ego</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-8" aria-labelledby="fragment-toggle-8">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Walking forward in the feeling of love, I chose ExaWizards. I launched Well-being AI products there and went through its IPO from the inside. I joined believing we would solve social problems.</p>
-                <p>But before I knew it, I was being pulled by the gravity of capitalism. The structure I had only watched from the outside in Silicon Valley — now I was inside it.</p>
-                <p>And I noticed one more thing. Behind the goodwill of "solving social problems" sat a self that wanted to be recognized. That wasn't the love I had touched in Vipassana meditation.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://note.com/futurehuman/n/n4a0d86b4c42c" target="_blank" rel="noopener noreferrer"
-                  class="frag-link">About me (note)</a>
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-8" disabled aria-expanded="true" aria-controls="fragment-detail-8">
+              <span class="frag-text">The ego behind<wbr> my wish to help</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-8" aria-labelledby="fragment-toggle-8">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>That wish to live with love took me to ExaWizards. I joined because I believed we could solve problems facing society. I helped launch an AI product for well-being and was there when the company went public.</p>
+                  <p>Before I knew it, the forces of capitalism had drawn me in again. The system I’d watched from the outside in Silicon Valley was now the one I was working in.</p>
+                  <p>Then I noticed something else. Tucked inside my sincere desire to help was a part of me that wanted recognition. Where was the love I’d felt in meditation?</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://note.com/futurehuman/n/n4a0d86b4c42c" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">About me on note</a>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-9" disabled aria-expanded="true" aria-controls="fragment-detail-9">
-          <span class="frag-text">Exploring Buddhism and AI, I ended up a comedian.</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-9" aria-labelledby="fragment-toggle-9">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Coaching kept teaching me one thing: by the time someone arrives at coaching, they have already stepped onto the path of transformation. The real question was the people still before that step.</p>
-                <p>The answer I arrived at was comedy. I entered Titan's school and performed as comedian Kagayakiman. People notice the moment things tilt slightly off-center — and they laugh. I was climbing the same mountain as meditation and coaching, from a different trail.</p>
-                <p>A life of testing ideas through play began here.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://www.youtube.com/watch?v=uLbldP4AGXY&t=4809s" target="_blank" rel="noopener noreferrer"
-                  class="frag-link">Kagayakiman YouTube</a>
-                <a href="https://note.com/futurehuman/n/nf21c24336ea3" target="_blank" rel="noopener noreferrer"
-                  class="frag-link">Why I joined comedy school (note)</a>
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-9" disabled aria-expanded="true" aria-controls="fragment-detail-9">
+              <span class="frag-text">I set out to study Buddhism and AI<wbr> and became a comedian</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-9" aria-labelledby="fragment-toggle-9">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>As I trained as a coach and sat down with more people, I began to notice something. By the time someone comes to coaching, they’ve already begun to change. How could I reach people who hadn’t taken that first step?</p>
+                  <p>My answer was comedy. I enrolled at Titan’s comedy school and began performing as Kagayakiman. Something shifts just a little from what we expect. We notice it, and we laugh. I was climbing the same mountain I’d climbed through meditation and coaching, by another trail.</p>
+                  <p>I’d found a way to test my ideas through play.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://www.youtube.com/watch?v=uLbldP4AGXY&t=4809s" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">Kagayakiman on YouTube</a>
+                  <a href="https://note.com/futurehuman/n/nf21c24336ea3" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">Why I went to comedy school</a>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-10" disabled aria-expanded="true" aria-controls="fragment-detail-10">
-          <span class="frag-text">At the edge of death, I saw kū (emptiness)</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-10" aria-labelledby="fragment-toggle-10">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>In a program at the frontier of consciousness work, I had a near-death experience. What I saw at the border between this world and the next was emptiness — kū.</p>
-                <p>Money, success, meaning — I had already let go of them all. Here I let go of even more: my body, and then even my breath. In a world that was nothing but consciousness, everything was there, and nothing was there.</p>
-                <p>When I came back, the fact that I could breathe was a miracle. That my family was there was a miracle. Once I had tasted kū, the everyday began to shine.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://note.com/futurehuman/n/n55784b4fc56c" target="_blank" rel="noopener noreferrer"
-                  class="frag-link">Near-death experience (note)</a>
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-10" disabled aria-expanded="true" aria-controls="fragment-detail-10">
+              <span class="frag-text">At the edge of death,<wbr> I saw emptiness</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-10" aria-labelledby="fragment-toggle-10">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>During a plant medicine program exploring altered states of consciousness, I felt as though I was dying. What I saw somewhere between this world and the next was what Buddhists call kū, emptiness.</p>
+                  <p data-turn>I’d already let go of money, success and meaning. This time, I let go of my body and even my breath. When all that remained was awareness, everything was there and nothing was there.</p>
+                  <p>When I came back, being able to breathe was a miracle. Having my family there was a miracle. After that glimpse of emptiness, ordinary life began to shine.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://note.com/futurehuman/n/n55784b4fc56c" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">My account of that experience</a>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </div>
       </div>
     </section>
 
     <!-- breath 2→3 -->
-    <section class="breath" aria-hidden="false">
-      <svg class="breath-stroke" width="56" height="2" viewBox="0 0 56 2" aria-hidden="true">
-        <line x1="0" y1="1" x2="56" y2="1" />
-      </svg>
-      <p>Each time I let something go, what truly mattered came into view.</p>
+    <section class="breath clearing">
+      <canvas class="ink-field" data-scene="5" aria-hidden="true"></canvas>
+      <p><span>Each time I let go,</span> <span>what truly mattered</span> <span>came into view.</span></p>
     </section>
 
-    <!-- ── ZONE III: Back to the everyday ── -->
+    <!-- ── ZONE 3: 三 また日常に（還り） ── -->
     <section class="zone" id="zone-3" aria-labelledby="zone-title-3">
       <header class="zone-head">
-        <span class="zone-kanji" aria-hidden="true">三</span>
-        <h2 class="zone-sub" id="zone-title-3">III  Back to the everyday</h2>
+        <div class="vignette">
+          <img src="./images/ku/chapter-3.webp?v=3780740e372b" width="1000" height="800" loading="lazy" decoding="async" alt="">
+          <canvas class="ink-field" data-scene="3" aria-hidden="true"></canvas>
+        </div>
+        <h2 class="zone-sub" id="zone-title-3"><span lang="ja">三</span> Back to the everyday</h2>
       </header>
-      <span class="zone-stroke" aria-hidden="true"></span>
-
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-11" disabled aria-expanded="true" aria-controls="fragment-detail-11">
-          <span class="frag-text">I came home to the everyday</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-11" aria-labelledby="fragment-toggle-11">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Having seen emptiness, the place I came back to was the everyday. Not as a compromise. After chasing outward, diving inward, and letting it all go, I noticed that what was right in front of me was everything.</p>
-                <p>We have entered an age where AI surpasses human intelligence. That is exactly why we need the strength to face our own inner world. When consciousness shifts, the way we live shifts. When the way we live shifts and we can hold the world at arm's length, more people are able to truly cherish the everyday in front of them. That is what my whole journey has taught me.</p>
+      <div class="stories">
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-11" disabled aria-expanded="true" aria-controls="fragment-detail-11">
+              <span class="frag-text">Coming home to ordinary life</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-11" aria-labelledby="fragment-toggle-11">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>After that glimpse of emptiness, I came back to the everyday. It felt like coming home. I’d spent years reaching outward, looking inward and letting go, only to realize that everything was right here in front of me.</p>
+                  <p>We’re entering an age in which AI is beginning to surpass human intelligence. I think that makes the ability to look inward all the more important. A shift in awareness changes how we live. When we can really be here, grateful for this moment, it becomes easier to cherish the ordinary life in front of us. That’s what the journey taught me.</p>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-12" disabled aria-expanded="true" aria-controls="fragment-detail-12">
-          <span class="frag-text">Creating spaces for consciousness transformation</span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-12" aria-labelledby="fragment-toggle-12">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Chased success, chased truth, came home to the everyday. The journey taught me this: consciousness doesn't shift through information. Only through experience — facing conflict, being questioned in dialogue, sharing the same space — do people truly change.</p>
-                <p>In the age of AI, these experiences need to be made on purpose.</p>
+        <div class="fragment">
+          <h3>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-12" disabled aria-expanded="true" aria-controls="fragment-detail-12">
+              <span class="frag-text">Making room for change<wbr> and connection</span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <section class="fragment-detail" id="fragment-detail-12" aria-labelledby="fragment-toggle-12">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>I chased success, meaning and truth, and came home to the everyday. Along the way, I learned how little information alone changes us. What changes us is an experience. A conflict we have to face. A question someone asks us in conversation. A moment spent in the same place.</p>
+                  <p>I want to create places and experiences where we can change from within and find our way back to a more natural way of being. From there, we can reconnect with one another, with society and with the natural world.</p>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
+          </section>
+        </div>
       </div>
     </section>
 
-    <!-- breath 3 — Return → Practice -->
-    <section class="breath" aria-hidden="false">
-      <svg class="breath-stroke" width="56" height="2" viewBox="0 0 56 2" aria-hidden="true">
-        <line x1="0" y1="1" x2="56" y2="1" />
-      </svg>
+    <!-- breath 3 — 還り → 営み -->
+    <section class="breath homecoming">
+      <canvas class="ink-field" data-scene="6" aria-hidden="true"></canvas>
+      <img class="breath-circle" src="./images/ku/jugyuzu.webp?v=c4702d7b0674" width="1254" height="1254" alt="An ink circle inspired by the Ten Oxherding Pictures. An ox bows its head in the lower right brushstroke." loading="lazy" decoding="async">
       <p>Here. Now.</p>
     </section>
 
-    <!-- ── Chapter: Practice ── -->
-    <section class="chapter" id="practices">
-      <span class="chapter-sub">Present practice</span>
-      <h2 class="chapter-title">Practice</h2>
-    </section>
-
-    <!-- ── CLUSTER: Daily life ── -->
-    <section class="cluster" aria-labelledby="cluster-title-1">
-      <header class="cluster-head">
-        <h3 class="cluster-kanji" id="cluster-title-1"><span aria-hidden="true">暮</span><span class="sr-only">Daily life</span></h3>
-        <span class="cluster-en">KURASHI — daily life</span>
+    <!-- ── 営み — 現在の実践 ── -->
+    <section class="practices" id="practices" aria-labelledby="practice-title">
+      <header class="chapter">
+        <span class="chapter-sub">What I do today</span>
+        <h2 class="chapter-title" id="practice-title">Practice</h2>
+        <canvas class="tide" data-scene="7" aria-hidden="true"></canvas>
       </header>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-13" disabled aria-expanded="true" aria-controls="fragment-detail-13">
-          <span class="frag-text">Running the family business<span class="frag-sub">ao. inc. / 9 beauty salons</span></span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-13" aria-labelledby="fragment-toggle-13">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>My wife and I run ao. inc., which operates 9 beauty salons. No matter how far AI advances, the experience of human hands making someone more beautiful — of being cared for inside hospitality — cannot be replaced. The faster technology accelerates, the more value rises in the time humans spend facing humans. We are building, as a business, the spaces that make that time possible.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://ao-inc.company/" target="_blank" rel="noopener noreferrer" class="frag-link">ao. inc.</a>
+      <!-- ── CLUSTER: 暮らし ── -->
+      <section class="cluster" aria-labelledby="cluster-title-1">
+        <header class="cluster-head">
+          <canvas class="ink-field" data-scene="9" aria-hidden="true"></canvas>
+          <svg class="cluster-mark" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="26" cy="10" r="5"/><path d="M1 27L11 12L22 27M18 22L23 17L33 27M4 30H30"/>
+          </svg>
+          <h3 class="cluster-kanji" id="cluster-title-1"><span aria-hidden="true">暮</span><span class="sr-only">Daily life</span></h3>
+          <span class="cluster-en">KURASHI — daily life</span>
+        </header>
+
+        <div class="fragment">
+          <h4>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-13" disabled aria-expanded="true" aria-controls="fragment-detail-13">
+              <span class="frag-text">Running the family business<span class="frag-sub">ao. inc. / Nine beauty salons</span></span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <section class="fragment-detail" id="fragment-detail-13" aria-labelledby="fragment-toggle-13">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>My wife and I run ao. inc., a family business with nine beauty salons. However far AI goes, I can’t imagine it replacing the care you feel when another person works with their hands to bring out your beauty. The faster technology moves, the more precious that time together becomes. Running the salons is how we make room for it.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://ao-inc.company/" target="_blank" rel="noopener noreferrer" class="frag-link">ao.
+                    inc.</a>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-14" disabled aria-expanded="true" aria-controls="fragment-detail-14">
-          <span class="frag-text">Growing a thousand-year forest<span class="frag-sub">SHINDO</span></span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-14" aria-labelledby="fragment-toggle-14">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>SHINDO — a project co-creating a form of agriculture that grows a thousand-year forest. Joined as a founding member. Clothing, food, shelter, community, energy — produced with our own hands. Living out, from the soil up, the way of life that lies beyond consciousness transformation.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://shindoproject.com/" target="_blank" rel="noopener noreferrer"
-                  class="frag-link">SHINDO</a>
+        <div class="fragment">
+          <h4>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-14" disabled aria-expanded="true" aria-controls="fragment-detail-14">
+              <span class="frag-text">Growing a thousand-year forest<span class="frag-sub">SHINDO</span></span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <section class="fragment-detail" id="fragment-detail-14" aria-labelledby="fragment-toggle-14">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>I joined SHINDO as one of its earliest partners. Together we’re exploring ways to farm that can nurture a forest for a thousand years. What would it mean to grow our own food, make our own clothes, build homes, generate energy and form a community? For me, it’s a way to put a shift in awareness into practice, starting with the soil.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://shindoproject.com/" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">SHINDO</a>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
-    </section>
+          </section>
+        </div>
+      </section>
 
-    <!-- ── CLUSTER: Voice ── -->
-    <section class="cluster" aria-labelledby="cluster-title-2">
-      <header class="cluster-head">
-        <h3 class="cluster-kanji" id="cluster-title-2"><span aria-hidden="true">声</span><span class="sr-only">Voice</span></h3>
-        <span class="cluster-en">KOE — voice</span>
-      </header>
+      <!-- ── CLUSTER: 声 ── -->
+      <section class="cluster" aria-labelledby="cluster-title-2">
+        <header class="cluster-head">
+          <canvas class="ink-field" data-scene="10" aria-hidden="true"></canvas>
+          <svg class="cluster-mark" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 15V19M8 10V24M13 4V30M18 12V22M23 7V27M28 12V22M33 15V19"/>
+          </svg>
+          <h3 class="cluster-kanji" id="cluster-title-2"><span aria-hidden="true">声</span><span class="sr-only">Voice</span></h3>
+          <span class="cluster-en">KOE — voice</span>
+        </header>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-15" disabled aria-expanded="true" aria-controls="fragment-detail-15">
-          <span class="frag-text">Delivering it through voice (podcasts)<span class="frag-sub">Strategic Happiness / Post-Capitalist Kept-Man Theory / STORYS — Life Stories</span></span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-15" aria-labelledby="fragment-toggle-15">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Stories, consciousness transformation, post-capitalism — the themes vary, but every show is built to deliver an entry point for noticing, through voice.</p>
+        <div class="fragment">
+          <h4>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-15" disabled aria-expanded="true" aria-controls="fragment-detail-15">
+              <span class="frag-text">Three podcasts, one question at a time<span class="frag-sub">Strategic Happiness / Post-Capitalist Kept-Man Theory / <span>STORYS — Life Stories</span></span></span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <section class="fragment-detail" id="fragment-detail-15" aria-labelledby="fragment-toggle-15">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>I talk about life stories, shifts in awareness and what might come after capitalism. Each show starts somewhere different. My hope is that hearing another voice will help you notice something in your own life.</p>
+                </div>
+                <div class="pod-list">
+                  <a href="https://open.spotify.com/show/4IT6zgmcXa4PL4HlvAnkCL?si=6a1dbf5cb0754e05&amp;nd"
+                    target="_blank" rel="noopener noreferrer" class="pod-card">
+                    <img src="./pod-strategic.avif" alt="Strategic Happiness cover" width="60" height="60" loading="lazy" decoding="async">
+                    <span>Strategic Happiness&#10;How do we live in the age of AI?</span>
+                  </a>
+                  <a href="https://open.spotify.com/show/7ceyWzwydxB5Ycmj5jlkTp?si=786d3fbfd23b4496" target="_blank"
+                    rel="noopener noreferrer" class="pod-card">
+                    <img src="./pod-himo.avif" alt="Post-Capitalist Kept-Man Theory cover" width="60" height="60" loading="lazy" decoding="async">
+                    <span>Post-Capitalist Kept-Man Theory&#10;How to live beyond capitalism</span>
+                  </a>
+                  <a href="https://open.spotify.com/show/5XJYg9A8Th17oR3D5uC67j?si=2506386665864b77" target="_blank"
+                    rel="noopener noreferrer" class="pod-card">
+                    <img src="./pod-storys.avif" alt="STORYS — Life Stories cover" width="60" height="60" loading="lazy" decoding="async">
+                    <span>STORYS — Life Stories&#10;Tell me your story.</span>
+                  </a>
+                </div>
               </div>
-              <div class="pod-list">
-                <a href="https://open.spotify.com/show/4IT6zgmcXa4PL4HlvAnkCL?si=6a1dbf5cb0754e05&amp;nd" target="_blank"
-                  rel="noopener noreferrer" class="pod-card">
-                  <img src="./pod-strategic.avif" alt="Strategic Happiness" width="60" height="60" decoding="async" loading="lazy">
-                  <span>Strategic Happiness&#10;— How to live in the age of AI —</span>
+            </div>
+          </section>
+        </div>
+
+        <div class="fragment">
+          <h4>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-16" disabled aria-expanded="true" aria-controls="fragment-detail-16">
+              <span class="frag-text">Bringing people together through voice<span class="frag-sub">STORYS Podcast Studio</span></span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <section class="fragment-detail" id="fragment-detail-16" aria-labelledby="fragment-toggle-16">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>We help people make podcasts, from the first idea to the day the show goes live. We begin with coaching, listening for the host’s own story and helping them find a voice for it. The moment I care about is the one when something shifts in a listener.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://nexuspodcast.studio.site/" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">STORYS Podcast Studio</a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ── CLUSTER: 物語 ── -->
+      <section class="cluster" aria-labelledby="cluster-title-3">
+        <header class="cluster-head">
+          <canvas class="ink-field" data-scene="11" aria-hidden="true"></canvas>
+          <svg class="cluster-mark" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 6Q11 5 17 10Q23 5 32 6V25Q23 24 17 29Q11 24 2 25ZM17 10V29M7 12Q10 12 13 14M7 16Q10 16 13 18"/>
+          </svg>
+          <h3 class="cluster-kanji" id="cluster-title-3"><span aria-hidden="true">物</span><span class="sr-only">Stories</span></h3>
+          <span class="cluster-en">MONOGATARI — story</span>
+        </header>
+
+        <div class="fragment">
+          <h4>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-17" disabled aria-expanded="true" aria-controls="fragment-detail-17">
+              <span class="frag-text">Connecting people<wbr> to each other and to places<span class="frag-sub">STORYS.JP</span></span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <section class="fragment-detail" id="fragment-detail-17" aria-labelledby="fragment-toggle-17">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>As a co-founder and director of WA108, I help run STORYS.JP, a place for people to tell, preserve and share their life stories. Through in-depth interviews, we get to know the person behind a story and help others build lasting ties to the places they call home.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://www.wa108.com/" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">WA108 Inc.</a>
+                  <a href="https://storys.jp" target="_blank" rel="noopener noreferrer" class="frag-link">STORYS.JP</a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="fragment">
+          <h4>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-18" disabled aria-expanded="true" aria-controls="fragment-detail-18">
+              <span class="frag-text">108 people helping one another<span class="frag-sub">STORYS STAND / Ikejiri-Ōhashi</span></span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <section class="fragment-detail" id="fragment-detail-18" aria-labelledby="fragment-toggle-18">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>A members’ space for 108 people, with a podcast studio, a shared bookstore and a place to work. We’re starting in Ikejiri-Ōhashi and Okinawa. We want people to find each other naturally, in the company of books and voices.</p>
+                </div>
+                <div class="frag-links">
+                  <a href="https://www.storys.jp/podcasts/stand/tokyo/studio" target="_blank" rel="noopener noreferrer"
+                    class="frag-link">STORYS STAND</a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ── CLUSTER: 対話 ── -->
+      <section class="cluster" aria-labelledby="cluster-title-4">
+        <header class="cluster-head">
+          <canvas class="ink-field" data-scene="12" aria-hidden="true"></canvas>
+          <svg class="cluster-mark" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="14" r="10"/><circle cx="22" cy="20" r="10"/>
+          </svg>
+          <h3 class="cluster-kanji" id="cluster-title-4"><span aria-hidden="true">対</span><span class="sr-only">Dialogue</span></h3>
+          <span class="cluster-en">TAIWA — dialogue</span>
+        </header>
+
+        <div class="fragment">
+          <h4>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-19" disabled aria-expanded="true" aria-controls="fragment-detail-19">
+              <span class="frag-text">Looking inward together<span class="frag-sub">ICF-certified coach</span></span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <section class="fragment-detail" id="fragment-detail-19" aria-labelledby="fragment-toggle-19">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>Meditation made me want to share the experience of a shift in awareness. For some people, a conversation is an easier place to begin. It fits into an ordinary day. I know what it’s like to run on fear and anxiety, recognize my own ego and find my way back to love. That experience helps me sit with someone as they change. Coaching is the quietest way I know to do that, one person at a time.</p>
+                  <p>I’m an Associate Certified Coach (ACC) with the International Coaching Federation. As of March 15, 2026, I’ve coached at least 160 people for a total of over 500 hours.</p>
+                  <p>My clients have included founders from seed stage to Series B, social entrepreneurs, student founders, a former Japan CEO of a multinational, a former product manager at a global tech firm and consultants at major international firms. I’ve also worked with startup executives and CMOs, design company CEOs and directors, managers in entertainment, beauty company CEOs, engineering and business leads at large startups, freelancers, professional coaches, career counselors and comedians.</p>
+                </div>
+                <a class="cta-card" href="./walking-coaching/">
+                  <span class="cta-title">Walking coaching <span class="cta-arrow" aria-hidden="true">→</span></span>
+                  <span class="cta-sub">A two-hour walk to listen to yourself. Learn about the session and apply.</span>
                 </a>
-                <a href="https://open.spotify.com/show/7ceyWzwydxB5Ycmj5jlkTp?si=786d3fbfd23b4496" target="_blank"
-                  rel="noopener noreferrer" class="pod-card">
-                  <img src="./pod-himo.avif" alt="Post-Capitalist Kept-Man Theory" width="60" height="60" decoding="async" loading="lazy">
-                  <span>Post-Capitalist Kept-Man Theory&#10;— A practical guide to living after capitalism —</span>
-                </a>
-                <a href="https://open.spotify.com/show/5XJYg9A8Th17oR3D5uC67j?si=2506386665864b77" target="_blank"
-                  rel="noopener noreferrer" class="pod-card">
-                  <img src="./pod-storys.avif" alt="STORYS — Life Stories" width="60" height="60" decoding="async" loading="lazy">
-                  <span>STORYS — Life Stories&#10;| Tell me your story.</span>
-                </a>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
+      </section>
 
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-16" disabled aria-expanded="true" aria-controls="fragment-detail-16">
-          <span class="frag-text">Growing connection through voice<span class="frag-sub">STORYS Podcast Studio</span></span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-16" aria-labelledby="fragment-toggle-16">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>A studio that supports podcast production from concept to release. We start by drawing out the host's own story through coaching, then carry it into voice. What we want to deliver isn't a polished show — it's content that shifts something in whoever listens.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://nexuspodcast.studio.site/" target="_blank" rel="noopener noreferrer" class="frag-link">STORYS Podcast Studio</a>
+      <!-- ── CLUSTER: 時代 ── -->
+      <section class="cluster" aria-labelledby="cluster-title-5">
+        <header class="cluster-head">
+          <canvas class="ink-field" data-scene="13" aria-hidden="true"></canvas>
+          <svg class="cluster-mark" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="17" cy="17" r="12"/><path d="M17 0V34M0 17H34M5 5L29 29M5 29L29 5"/>
+          </svg>
+          <h3 class="cluster-kanji" id="cluster-title-5"><span aria-hidden="true">時</span><span class="sr-only">Our times</span></h3>
+          <span class="cluster-en">JIDAI — era</span>
+        </header>
+
+        <div class="fragment">
+          <h4>
+            <button type="button" class="fragment-toggle" id="fragment-toggle-20" disabled aria-expanded="true" aria-controls="fragment-detail-20">
+              <span class="frag-text">Working with AI<wbr> as it changes<span class="frag-sub">Creative2 / AI advisor</span></span>
+              <span class="toggle-icon" aria-hidden="true"></span>
+            </button>
+          </h4>
+          <section class="fragment-detail" id="fragment-detail-20" aria-labelledby="fragment-toggle-20">
+            <div>
+              <div class="frag-inner">
+                <div class="frag-body">
+                  <p>Since 2025, I’ve advised the media company Creative2 on AI. Working alongside the people using it every day gives me a firsthand sense of how quickly it’s changing.</p>
+                </div>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
+      </section>
+
     </section>
-
-    <!-- ── CLUSTER: Story ── -->
-    <section class="cluster" aria-labelledby="cluster-title-3">
-      <header class="cluster-head">
-        <h3 class="cluster-kanji" id="cluster-title-3"><span aria-hidden="true">物</span><span class="sr-only">Story</span></h3>
-        <span class="cluster-en">MONOGATARI — story</span>
-      </header>
-
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-17" disabled aria-expanded="true" aria-controls="fragment-detail-17">
-          <span class="frag-text">Mapping moments of transformation from life stories<span class="frag-sub">STORYS.JP</span></span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-17" aria-labelledby="fragment-toggle-17">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Founder and Director of WA108 Inc. We run STORYS.JP — a platform for telling, preserving, and delivering the stories behind people's lives. Through deep interviews, we capture the moments of transformation, then connect them to the next person's noticing.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://www.wa108.com/" target="_blank" rel="noopener noreferrer" class="frag-link">WA108 Inc.</a>
-                <a href="https://storys.jp" target="_blank" rel="noopener noreferrer" class="frag-link">STORYS.JP</a>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-18" disabled aria-expanded="true" aria-controls="fragment-detail-18">
-          <span class="frag-text">108 people helping each other<span class="frag-sub">STORYS STAND / Ikejiri-Ōhashi</span></span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-18" aria-labelledby="fragment-toggle-18">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>A 108-member private hub with a podcast studio, shared bookstore, and coworking space. Rolling out from Ikejiri-Ōhashi and Okinawa. A place where voice, books, and people cross paths — an ecosystem where consciousness transformation happens naturally.</p>
-              </div>
-              <div class="frag-links">
-                <a href="https://storyspodcasthub.vercel.app/" target="_blank" rel="noopener noreferrer"
-                  class="frag-link">STORYS STAND</a>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <!-- ── CLUSTER: Dialogue ── -->
-    <section class="cluster" aria-labelledby="cluster-title-4">
-      <header class="cluster-head">
-        <h3 class="cluster-kanji" id="cluster-title-4"><span aria-hidden="true">対</span><span class="sr-only">Dialogue</span></h3>
-        <span class="cluster-en">TAIWA — dialogue</span>
-      </header>
-
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-19" disabled aria-expanded="true" aria-controls="fragment-detail-19">
-          <span class="frag-text">Dialogue with the inner world<span class="frag-sub">ICF-certified coach</span></span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-19" aria-labelledby="fragment-toggle-19">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>Meditation sparked my wish to deliver consciousness transformation. But meditation isn't the doorway for everyone. Dialogue lets people change on the extension of daily life. Because I once ran on fear and anxiety, noticed the ego, and returned to the feeling of love myself, I can sit with another person's inner transformation. Coaching is the quietest path to consciousness transformation — one person at a time.</p>
-                <p>ICF-certified coach (ACC). 160+ cumulative clients, 500+ cumulative session hours (as of 2026-03-15).</p>
-                <p>Past clients: seed–Series B founders / social entrepreneurs / former foreign-firm Japan CEOs / student founders / former PMs at big foreign IT firms / big-firm consultants / startup executives / CMOs of fast-growing startups / design-firm CEOs / design-firm executives / managers at big foreign entertainment firms / beauty company CEOs / engineering leads at mega-ventures / business leads at mega-ventures / freelancers / professional coaches / career counselors / comedians.</p>
-              </div>
-              <a class="cta-card" href="https://kagakawa.notion.site/63d495c976034993b75506254a00edb9" target="_blank" rel="noopener noreferrer">
-                <span class="cta-title">Walking coaching — book a session <span class="cta-arrow" aria-hidden="true">→</span></span>
-                <span class="cta-sub">One quiet hour, side by side. Learn more about coaching.</span>
-              </a>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
-    <!-- ── CLUSTER: Era ── -->
-    <section class="cluster" aria-labelledby="cluster-title-5">
-      <header class="cluster-head">
-        <h3 class="cluster-kanji" id="cluster-title-5"><span aria-hidden="true">時</span><span class="sr-only">Era</span></h3>
-        <span class="cluster-en">JIDAI — era</span>
-      </header>
-
-      <div class="fragment">
-        <button type="button" class="fragment-toggle" id="fragment-toggle-20" disabled aria-expanded="true" aria-controls="fragment-detail-20">
-          <span class="frag-text">Accompanying AI's dramatic evolution from the inside<span class="frag-sub">Creative2 / AI Advisor</span></span>
-          <span class="toggle-icon" aria-hidden="true"></span>
-        </button>
-        <section class="fragment-detail" id="fragment-detail-20" aria-labelledby="fragment-toggle-20">
-          <div>
-            <div class="frag-inner">
-              <div class="frag-body">
-                <p>AI advisor at media company Creative2 since 2025. Accompanying and personally experiencing AI's rapid evolution from within the business.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-
   </main>
 
-  <!-- ── Notes ── -->
+  <!-- ── 別記 (強み) ── -->
   <section class="appendix">
     <p class="appendix-label">Notes</p>
 
@@ -652,11 +766,11 @@
         <div>
           <div class="frag-inner">
             <ul class="strengths-list">
-              <li><span class="strength-name">Futuristic</span><span class="strength-desc">Inspires others with visions of the future.</span></li>
-              <li><span class="strength-name">Ideation</span><span class="strength-desc">Finds connections between seemingly disparate phenomena.</span></li>
-              <li><span class="strength-name">Individualization</span><span class="strength-desc">Brings teams together through each person's uniqueness.</span></li>
-              <li><span class="strength-name">Learner</span><span class="strength-desc">Finds meaning in learning itself, more than in outcomes.</span></li>
-              <li><span class="strength-name">Restorative</span><span class="strength-desc">Locates the source of problems and resolves them.</span></li>
+              <li><span class="strength-name">Futuristic</span><span class="strength-desc">Helping others see a future they’re excited about</span></li>
+              <li><span class="strength-name">Ideation</span><span class="strength-desc">Finding connections between seemingly unrelated things</span></li>
+              <li><span class="strength-name">Individualization</span><span class="strength-desc">Bringing a team together through what makes each person unique</span></li>
+              <li><span class="strength-name">Learner</span><span class="strength-desc">Finding joy in learning itself</span></li>
+              <li><span class="strength-name">Restorative</span><span class="strength-desc">Tracking down the source of a problem and solving it</span></li>
             </ul>
           </div>
         </div>
@@ -664,16 +778,21 @@
     </div>
   </section>
 
-  <!-- ── FOOTER ── -->
+  <!-- ── FOOTER (縁) ── -->
   <footer class="footer" id="contact" aria-label="Connect">
-    <p class="footer-intro">If this resonates, say hi.</p>
+    <canvas class="ink-field" data-scene="14" aria-hidden="true"></canvas>
+    <div class="footer-kicker"><span aria-hidden="true">縁</span><span lang="en">CONTACT</span></div>
+    <p class="footer-intro">If something here speaks to you, say hello.</p>
 
     <div class="footer-group">
       <span class="footer-group-label">Listen</span>
       <div class="footer-links">
-        <a class="footer-link" href="https://open.spotify.com/show/4IT6zgmcXa4PL4HlvAnkCL?si=6a1dbf5cb0754e05&amp;nd" target="_blank" rel="noopener noreferrer">Podcast｜Strategic Happiness</a>
-        <a class="footer-link" href="https://open.spotify.com/show/7ceyWzwydxB5Ycmj5jlkTp?si=786d3fbfd23b4496" target="_blank" rel="noopener noreferrer">Podcast｜Post-Capitalist Kept-Man Theory</a>
-        <a class="footer-link" href="https://open.spotify.com/show/5XJYg9A8Th17oR3D5uC67j?si=2506386665864b77" target="_blank" rel="noopener noreferrer">Podcast｜STORYS — Life Stories</a>
+        <a class="footer-link" href="https://open.spotify.com/show/4IT6zgmcXa4PL4HlvAnkCL?si=6a1dbf5cb0754e05&amp;nd"
+          target="_blank" rel="noopener noreferrer">Strategic Happiness</a>
+        <a class="footer-link" href="https://open.spotify.com/show/7ceyWzwydxB5Ycmj5jlkTp?si=786d3fbfd23b4496"
+          target="_blank" rel="noopener noreferrer">Post-Capitalist Kept-Man Theory</a>
+        <a class="footer-link" href="https://open.spotify.com/show/5XJYg9A8Th17oR3D5uC67j?si=2506386665864b77"
+          target="_blank" rel="noopener noreferrer">STORYS — Life Stories</a>
         <a class="footer-link" href="https://note.com/futurehuman" target="_blank" rel="noopener noreferrer">note</a>
       </div>
     </div>
@@ -683,34 +802,37 @@
       <div class="footer-links">
         <a class="footer-link" href="https://ao-inc.company/" target="_blank" rel="noopener noreferrer">ao inc.</a>
         <a class="footer-link" href="https://www.storys.jp/" target="_blank" rel="noopener noreferrer">STORYS.JP</a>
-        <a class="footer-link" href="https://gsacademy.jp/" target="_blank" rel="noopener noreferrer">G's Academy mentor</a>
+        <a class="footer-link" href="https://gsacademy.jp/" target="_blank" rel="noopener noreferrer">G’s Academy mentor</a>
         <a class="footer-link" href="https://angl.jp/kagakawa" target="_blank" rel="noopener noreferrer">Angel investing</a>
       </div>
     </div>
 
     <div class="footer-group">
-      <span class="footer-group-label">Reach out</span>
+      <span class="footer-group-label">Get in touch</span>
       <div class="footer-links">
-        <a class="footer-link" href="https://twitter.com/kagayakimann" target="_blank" rel="noopener noreferrer">𝕏 / Twitter</a>
-        <a class="footer-link" href="https://instagram.com/kagayakiman" target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a class="footer-link" href="https://www.linkedin.com/in/kagakawabata" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="footer-link" href="https://m.facebook.com/profile.php?id=100000652354295" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a class="footer-link" href="https://www.messenger.com/t/kagakawa" target="_blank" rel="noopener noreferrer">Messenger</a>
-        <a class="footer-link" href="https://kagakawa.notion.site/63d495c976034993b75506254a00edb9" target="_blank" rel="noopener noreferrer">Walking coaching</a>
-        <a class="footer-link" href="https://note.com/futurehuman/n/n4a0d86b4c42c" target="_blank" rel="noopener noreferrer">About me (note)</a>
+        <a class="footer-link" href="https://twitter.com/kagayakimann" target="_blank" rel="noopener noreferrer">𝕏 /
+          Twitter</a>
+        <a class="footer-link" href="https://instagram.com/kagayakiman" target="_blank"
+          rel="noopener noreferrer">Instagram</a>
+        <a class="footer-link" href="https://www.linkedin.com/in/kagakawabata" target="_blank"
+          rel="noopener noreferrer">LinkedIn</a>
+        <a class="footer-link" href="https://m.facebook.com/profile.php?id=100000652354295" target="_blank"
+          rel="noopener noreferrer">Facebook</a>
+        <a class="footer-link" href="https://www.messenger.com/t/kagakawa" target="_blank"
+          rel="noopener noreferrer">Messenger</a>
+        <a class="footer-link" href="./walking-coaching/">Walking coaching</a>
+        <a class="footer-link" href="https://note.com/futurehuman/n/n4a0d86b4c42c" target="_blank"
+          rel="noopener noreferrer">About me on note</a>
       </div>
     </div>
 
-    <div class="footer-sign">
-      <img class="profile" src="./profile.jpg" alt="Kagayaki Kawabata" width="88" height="88" decoding="async" loading="lazy">
-      <div class="sign-row">
-        <p class="sign-romaji">KAGAYAKI KAWABATA</p>
-        <img class="hanko" src="./kagakawa-hanko.png" alt="Seal" width="44" height="44" decoding="async" loading="lazy">
-      </div>
-    </div>
+    <p class="footer-sign">
+      <span lang="en">KAGAYAKI KAWABATA</span>
+      <img class="hanko" src="./kagakawa-hanko.png" width="40" height="40" alt="Kagayaki’s red seal" loading="lazy" decoding="async">
+    </p>
 
     <nav class="footer-foot" aria-label="Language">
-      <a href="https://kagakawa.com/jp/" aria-label="日本語ページへ">日本語</a>
+      <a href="https://kagakawa.com/jp/" lang="ja" hreflang="ja">日本語</a>
       <span class="divider" aria-hidden="true">/</span>
       <span class="current" aria-current="page">English</span>
     </nav>
