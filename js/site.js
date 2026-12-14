@@ -280,7 +280,7 @@
       load.disconnect();
       try {
         await import('../walking-coaching/scenery.js?v=f14aec44af0b');
-        await import('../walking-coaching/passage.js?v=84073a890020');
+        await import('../walking-coaching/passage.js?v=513495d92dd5');
         paint = window.walkScenes.forest(forest);
       } catch {
         invitation.classList.add('no-forest');
