@@ -344,6 +344,42 @@ html[lang="en"] .hero-name .hanko { width: 1.18em; margin-left: .57em; vertical-
   .chapter-nav a.on-night[aria-current] { color: #fff; }
 }
 
+/* 星から墨へ。The last viewport of the cover and the first of the
+   profile share one sheet of paper. Their combined length is unchanged. */
+@media screen {
+  [data-motion="on"] .overture.with-portrait {
+    height: 342vh;
+    height: calc(max(242svh, 1190px) + 100svh);
+    margin-bottom: -100vh; margin-bottom: -100svh;
+  }
+  [data-motion="on"] .with-portrait .hero {
+    height: 100vh; height: 100svh; min-height: 0; position: sticky; top: 0; animation: none;
+  }
+  [data-motion="on"] .with-portrait .hero::after { display: none; }
+  [data-motion="on"] .with-portrait .sky::before {
+    content: ''; position: absolute; inset: -50% 0 0;
+    background: linear-gradient(transparent, var(--paper) 32%);
+    transform: translateY(var(--dawn,100%));
+  }
+  [data-motion="on"] .with-portrait .scene::after { opacity: var(--night-left,1); }
+  [data-motion="on"] .with-portrait .stardust {
+    mix-blend-mode: var(--exposure,screen); opacity: var(--grains,1);
+  }
+  [data-motion="on"] .with-portrait + .prelude {
+    position: relative; opacity: var(--byline,1); pointer-events: var(--controls,auto);
+  }
+  [data-motion="on"] .with-portrait + .prelude:has(:focus-visible) {
+    opacity: 1; pointer-events: auto;
+  }
+  [data-motion="on"] .with-portrait + .prelude .portrait {
+    opacity: var(--print,1); transform: var(--register,none);
+  }
+  [data-motion="on"] .with-portrait + .prelude .portrait img { animation: none; }
+  @media (max-width: 760px) {
+    .prelude { overflow-x: clip; overflow-clip-margin: var(--edge); }
+  }
+}
+
 /* 序 */
 .spread, .zone, .chapter, .cluster, .appendix, .footer {
   width: var(--page); margin-inline: auto;
@@ -1007,11 +1043,18 @@ html[lang="en"] .ox-caption { letter-spacing: 0; }
   .byline { text-align: center; }
   .name-social { justify-content: center; }
   .portrait {
-    mix-blend-mode: multiply; position: relative; margin-inline: auto; overflow: visible;
+    position: relative; margin-inline: auto; overflow: visible;
     width: min(80%, 34svh, 320px); isolation: isolate;
   }
   .portrait img { position: relative; border-radius: 50%; }
-  .portrait .ink-field { inset: -30%; width: 160%; height: 160%; z-index: -1; }
+  .portrait::before {
+    content: ''; position: absolute; inset: -30%; z-index: -2;
+    background: var(--paper); pointer-events: none;
+  }
+  .portrait .ink-field {
+    inset: -30%; width: 160%; height: 160%; z-index: -1;
+    mask-image: radial-gradient(circle, black 47%, transparent 70%);
+  }
   .name-block { position: relative; margin-top: 46px; }
   .overview-body { line-height: 2.25; color: var(--subtle); }
   .profile-overview { border: 0; }
@@ -1341,6 +1384,7 @@ html:not([data-motion="on"]) *, html:not([data-motion="on"]) *::before, html:not
 .name-romaji { font: 15px/1.5 var(--ff-mincho); }
 .overview-title { font-size: clamp(21px, 1.96vw, 30px); line-height: 1.53; letter-spacing: 0; text-wrap: balance; }
 .overview-title > span { display: inline; }
+.overview-title > span:first-child { display: block; margin-bottom: .38em; }
 .overview-body, .cluster .frag-body, .stories .frag-body {
   line-height: 1.85; letter-spacing: .006em; text-wrap: pretty; overflow-wrap: break-word;
 }
@@ -1407,8 +1451,6 @@ html:not([data-motion="on"]) *, html:not([data-motion="on"]) *::before, html:not
   .hero-copy { top: 50%; font-size: min(3.6vw, 5.6svh); }
   .edition-frame { top: -2.3em; }
 }
-/* Keep the edge of the portrait's ink field indistinguishable from the paper. */
-.portrait .ink-field { mask-image: radial-gradient(circle, black 47%, transparent 71%); }
 @media (max-height: 680px) and (orientation: portrait) {
   .hero-copy { top: 28%; font-size: clamp(18px,3.42svh,6.45vw); }
 }
