@@ -35,10 +35,10 @@
     }
   </script>
   <link rel="stylesheet" href="./css/tokens.css?v=f2fd10add24c">
-  <link rel="stylesheet" href="./css/site.css?v=28dad81731036b32">
+  <link rel="stylesheet" href="./css/site.css?v=754cb4159c05605e">
   <script defer src="./js/cosmos.js?v=777ffc1f7fef"></script>
   <script defer src="./js/oxherding.js?v=7363c7c4d7c3" fetchpriority="low"></script>
-  <script defer src="./js/site.js?v=505ffcd98c7465f6" onerror="document.documentElement.classList.remove('js-ready'); delete document.documentElement.dataset.motion"></script>
+  <script defer src="./js/site.js?v=297eaf29d7172ad7" onerror="document.documentElement.classList.remove('js-ready'); delete document.documentElement.dataset.motion"></script>
 </head>
 
 <body>
@@ -297,11 +297,13 @@
     </section>
 
     <!-- breath 1→2 -->
-    <section class="breath crossing">
-      <canvas class="ink-field" data-scene="4" aria-hidden="true"></canvas>
-      <span class="breath-mark" aria-hidden="true"></span>
-      <p>For a moment, I held success in my hands.</p>
-      <p>It left me unfulfilled.</p>
+    <section class="breath crossing" id="crossing">
+      <div class="breath-frame">
+        <canvas class="ink-field" data-scene="4" aria-hidden="true"></canvas>
+        <span class="breath-mark" aria-hidden="true"></span>
+        <p>For a moment, I held success in my hands.</p>
+        <p>It left me unfulfilled.</p>
+      </div>
     </section>
 
     <!-- ── ZONE 2: 二 真理を追う ── -->
@@ -434,9 +436,11 @@
     </section>
 
     <!-- breath 2→3 -->
-    <section class="breath clearing">
-      <canvas class="ink-field" data-scene="5" aria-hidden="true"></canvas>
-      <p><span>Each time I let go,</span> <span>what truly mattered</span> <span>came into view.</span></p>
+    <section class="breath clearing" id="clearing">
+      <div class="breath-frame">
+        <canvas class="ink-field" data-scene="5" aria-hidden="true"></canvas>
+        <p><span>Each time I let go,</span> <span>what truly mattered</span> <span>came into view.</span></p>
+      </div>
     </section>
 
     <!-- ── ZONE 3: 三 また日常に（還り） ── -->
@@ -490,10 +494,12 @@
     </section>
 
     <!-- breath 3 — 還り → 営み -->
-    <section class="breath homecoming">
-      <canvas class="ink-field" data-scene="6" aria-hidden="true"></canvas>
-      <img class="breath-circle" src="./images/ku/jugyuzu.webp?v=c4702d7b0674" width="1254" height="1254" alt="An ink circle inspired by the Ten Oxherding Pictures. An ox bows its head in the lower right brushstroke." loading="lazy" decoding="async">
-      <p>Here. Now.</p>
+    <section class="breath homecoming" id="homecoming">
+      <div class="breath-frame">
+        <canvas class="ink-field" data-scene="6" aria-hidden="true"></canvas>
+        <img class="breath-circle" src="./images/ku/jugyuzu.webp?v=c4702d7b0674" width="1254" height="1254" alt="An ink circle inspired by the Ten Oxherding Pictures. An ox bows its head in the lower right brushstroke." loading="lazy" decoding="async">
+        <p>Here. Now.</p>
+      </div>
     </section>
 
     <!-- ── 営み — 現在の実践 ── -->
