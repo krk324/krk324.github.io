@@ -35,11 +35,11 @@
     }
   </script>
   <link rel="stylesheet" href="./css/tokens.css?v=f2fd10add24c">
-  <link rel="stylesheet" href="./css/site.css?v=feaf359fae90">
+  <link rel="stylesheet" href="./css/site.css?v=b058b2dfe4ee">
   <script defer src="./js/scenes.js?v=99e2f90c26e5"></script>
   <script defer src="./js/cosmos.js?v=c2aca3ccd2ce"></script>
-  <script defer src="./js/oxherding.js?v=7363c7c4d7c3" fetchpriority="low"></script>
-  <script defer src="./js/site.js?v=ec09ef2b00dc" onerror="document.documentElement.classList.remove('js-ready'); delete document.documentElement.dataset.motion"></script>
+  <script defer src="./js/oxherding.js?v=6cfc72eeb3f8" fetchpriority="low"></script>
+  <script defer src="./js/site.js?v=f0df0384ea4c" onerror="document.documentElement.classList.remove('js-ready'); delete document.documentElement.dataset.motion"></script>
 </head>
 
 <body>
@@ -77,6 +77,7 @@
           <a href="#profile">Profile</a>
           <a href="#zone-1">My story</a>
           <a href="#practices">Practice</a>
+          <a href="./experience/">The day only consciousness remained</a>
           <a href="#contact">Connect</a>
           <a class="walk-nav" href="./walking-coaching/">Walking coaching<span aria-hidden="true">→</span></a>
         </nav>
@@ -155,8 +156,7 @@
                 <li><span class="career-year">2026 – Present</span><span><span
                       class="career-where">WA108 Inc. / STORYS.JP</span><span class="career-role"> — Co-founder and director</span></span>
                 </li>
-                <li><span class="career-year">2025 – Present</span><span><span class="career-where">Creative2</span><span
-                      class="career-role"> — AI advisor</span></span></li>
+                <li><span class="career-year">2025 – Present</span><span><span class="career-where">AI advisor</span></span></li>
                 <li><span class="career-year">2022 – Present</span><span><span class="career-where">ao. inc.</span><span
                       class="career-role"> — Director</span></span></li>
                 <li><span class="career-year">2022 – Present</span><span><span class="career-where">G's ACADEMY</span><span
@@ -427,7 +427,8 @@
                 </div>
                 <div class="frag-links">
                   <a href="https://note.com/futurehuman/n/n55784b4fc56c" target="_blank" rel="noopener noreferrer"
-                    class="frag-link">My account of that experience</a>
+                    class="frag-link">My account of that experience (Japanese)</a>
+                  <a href="./experience/" class="frag-link">The Day Only Consciousness Remained — relive the experience →</a>
                 </div>
               </div>
             </div>
@@ -743,7 +744,7 @@
         <div class="fragment">
           <h4>
             <button type="button" class="fragment-toggle" id="fragment-toggle-20" disabled aria-expanded="true" aria-controls="fragment-detail-20">
-              <span class="frag-text">Working with AI<wbr> as it changes<span class="frag-sub">Creative2 / AI advisor</span></span>
+              <span class="frag-text">Working with AI<wbr> as it changes<span class="frag-sub">AI advisor</span></span>
               <span class="toggle-icon" aria-hidden="true"></span>
             </button>
           </h4>
@@ -751,7 +752,7 @@
             <div>
               <div class="frag-inner">
                 <div class="frag-body">
-                  <p>Since 2025, I’ve advised the media company Creative2 on AI. Working alongside the people using it every day gives me a firsthand sense of how quickly it’s changing.</p>
+                  <p>Since 2025, I’ve worked as an AI advisor. Working alongside the people using it every day gives me a firsthand sense of how quickly it’s changing.</p>
                 </div>
               </div>
             </div>
@@ -813,28 +814,54 @@
       </div>
     </section>
 
-    <figure class="ox-scroll" aria-label="Ten Oxherding Pictures" hidden>
-      <span class="ox-title" aria-hidden="true">Ten Oxherding Pictures</span>
-      <canvas width="560" height="356" role="img" aria-label="A herder searches for an ox, rides it home, and returns to meet people in the world."></canvas>
-      <figcaption>
-        <button class="ox-prev" type="button" aria-label="Previous scene">
-          <svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="currentColor" aria-hidden="true"><path d="M23 7H2l6-5"/></svg>
+    <div class="footer-welcome">
+      <figure class="ox-scroll" id="jugyuzu" aria-label="Ten Oxherding Pictures" hidden>
+        <div class="ox-plate">
+          <canvas width="560" height="356" role="img"></canvas>
+          <span class="ox-title" aria-hidden="true">Ten Oxherding Pictures<span class="ox-name"></span></span>
+          <button type="button" class="ox-play" aria-label="Pause animation">
+            <svg width="14" height="14" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+              <path class="ox-pause-glyph" d="M3 2h1v8H3zm5 0h1v8H8z"/>
+              <path class="ox-play-glyph" d="M3 1.6 10 6 3 10.4Z"/>
+            </svg>
+          </button>
+        </div>
+        <figcaption>
+          <div class="ox-verse">
+            <p class="ox-heading"><span class="ox-number"></span><span class="ox-chapter"></span></p>
+            <p class="ox-caption"></p>
+          </div>
+          <div class="ox-controls">
+            <button class="ox-prev" type="button" aria-label="Previous picture">
+              <svg width="36" height="15" viewBox="0 0 36 15" fill="none" stroke="currentColor" aria-hidden="true"><path d="M35 8.5H2L10 2.5"/></svg>
+            </button>
+            <button class="ox-open" type="button" aria-haspopup="dialog" aria-controls="ox-gallery">
+              <svg width="13" height="13" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
+                <circle cx="3" cy="3" r="2"/><circle cx="11" cy="3" r="2"/><circle cx="3" cy="11" r="2"/><circle cx="11" cy="11" r="2"/>
+              </svg>All ten pictures
+            </button>
+            <button class="ox-next" type="button" aria-label="Next picture">
+              <svg width="36" height="15" viewBox="0 0 36 15" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 8.5H34L26 2.5"/></svg>
+            </button>
+          </div>
+          <span class="sr-only" role="status"></span>
+        </figcaption>
+      </figure>
+      <div class="footer-greeting">
+        <div class="footer-kicker"><span aria-hidden="true">縁</span><span lang="en">CONTACT</span></div>
+        <p class="footer-intro">If something here speaks to you, say hello.</p>
+      </div>
+    </div>
+
+    <dialog class="ox-gallery" id="ox-gallery" aria-labelledby="ox-gallery-title" closedby="any">
+      <div class="ox-gallery-head">
+        <h2 id="ox-gallery-title">Ten Oxherding Pictures</h2>
+        <button type="button" autofocus>Back to the picture
+          <svg width="14" height="14" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 1l12 12M13 1L1 13"/></svg>
         </button>
-        <button type="button" class="ox-play" aria-describedby="ox-caption" data-play="Play animation" data-pause="Pause animation" aria-label="Pause animation">
-          <span class="ox-count" aria-hidden="true"><span>01</span> / 10</span>
-          <span class="ox-caption" id="ox-caption"></span>
-          <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-            <path class="ox-pause-glyph" d="M3 2h1v8H3zm5 0h1v8H8z"/>
-            <path class="ox-play-glyph" d="M3 1.6 10 6 3 10.4Z"/>
-          </svg>
-        </button>
-        <button class="ox-next" type="button" aria-label="Next scene">
-          <svg width="24" height="14" viewBox="0 0 24 14" fill="none" stroke="currentColor" aria-hidden="true"><path d="M1 7H22l-6-5"/></svg>
-        </button>
-      </figcaption>
-    </figure>
-    <div class="footer-kicker"><span aria-hidden="true">縁</span><span lang="en">CONTACT</span></div>
-    <p class="footer-intro">If something here speaks to you, say hello.</p>
+      </div>
+      <ol></ol>
+    </dialog>
 
     <div class="footer-group">
       <span class="footer-group-label">Listen</span>
@@ -862,6 +889,7 @@
     <div class="footer-group">
       <span class="footer-group-label">Get in touch</span>
       <div class="footer-links">
+        <a class="footer-link" href="./experience/">The Day Only Consciousness Remained</a>
         <a class="footer-link" href="https://twitter.com/kagayakimann" target="_blank" rel="noopener noreferrer">𝕏 /
           Twitter</a>
         <a class="footer-link" href="https://instagram.com/kagayakiman" target="_blank"
