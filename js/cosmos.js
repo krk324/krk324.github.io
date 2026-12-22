@@ -840,7 +840,7 @@
         ? min(width/3.75,height/4.55) : min(width/5.1,height*.79);
     const scale = !scene ? max(.86, (unit/242)**.73) : max(.84, min(1.7,density*.84));
     view.home = portrait ? [.5, .661] : [.645, .463];
-    view.pose = [.5, .5, unit, scale];
+    view.pose = [...(scene ? [.5, .5] : view.home), unit, scale];
     if (!scene) view.count = small.matches ? 55000 : budget;
     else if (scene === 6) view.count = 19000;
     else if (scene === 8) view.count = 16000;
